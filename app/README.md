@@ -140,6 +140,14 @@ server {
 
 Kalau sudah memakai HTTPS, set `COOKIE_SECURE=1` di `.env` lalu restart aplikasi.
 
+Kalau service berjalan sebagai `www-data`, pastikan folder yang perlu ditulis bisa diakses:
+
+```bash
+sudo chown -R www-data:www-data /var/www/undangan-online/app/data /var/www/undangan-online/uploads
+```
+
+Kalau tidak mau memakai systemd, `pm2 start server.js --name undangan-admin` juga bisa.
+
 ## Mengganti password admin
 
 1. Buka `app/.env`.
