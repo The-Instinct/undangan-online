@@ -11,10 +11,11 @@ Semua isi undangan diatur dari satu file, yaitu `content.js`. Tidak perlu paham 
 
 ## Mengubah isi: dua cara
 
-1. **Lewat halaman admin (disarankan).** Di folder `app/` ada aplikasi kecil Node.js + SQLite
+1. **Lewat halaman admin (disarankan).** Di folder `app/` ada aplikasi kecil PHP + SQLite
    dengan halaman admin berpassword. Semua isi (nama, tanggal, alamat, rekening, cerita, foto)
-   diubah lewat formulir, dan undangan membaca datanya dari database. Panduan lengkap:
-   [`app/README.md`](app/README.md).
+   diubah lewat formulir, dan undangan membaca datanya dari database. Cukup taruh foldernya di
+   folder web Apache yang sudah ada PHP, tanpa npm dan tanpa service tambahan.
+   Panduan lengkap: [`app/README.md`](app/README.md).
 2. **Lewat `content.js` di GitHub.** Tetap bisa, tanpa install apa pun. Caranya di bawah.
 
 Situs statis di GitHub Pages hanya membaca `content.js`. Kalau mengubah data lewat aplikasi
@@ -30,6 +31,7 @@ Pages ikut berubah.
 | `app.js` | Mesin yang menyusun halaman. Tidak perlu diubah. |
 | `content.js` | **Semua isi undangan.** Nama, tanggal, lokasi, cerita, foto, hadiah, RSVP. |
 | `photo-*.jpg`, `gallery-*.jpg` | Foto. Ganti dengan foto sendiri memakai nama file yang sama. |
+| `app/` | Aplikasi admin PHP + SQLite (opsional). Lihat [`app/README.md`](app/README.md). |
 | `README.md` | Panduan ini. |
 
 ## Cara mengubah isi (lewat GitHub, tanpa install apa pun)

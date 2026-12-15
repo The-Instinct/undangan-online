@@ -1,0 +1,28 @@
+# ============================================================
+# Pengaturan Apache untuk folder aplikasi undangan.
+# File ini membuat folder app/ aman kalau ditaruh di folder web.
+# ============================================================
+
+# Jangan tampilkan daftar isi folder.
+Options -Indexes
+
+# Halaman utama memakai index.php (undangan dari database).
+DirectoryIndex index.php
+
+# File yang tidak boleh diambil langsung dari browser.
+<FilesMatch "(^config\.php$|^config\.example\.php$|\.(db|db-wal|db-shm|sqlite|sqlite3|md|log|ini)$)">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# Halaman admin tidak perlu diindeks mesin pencari.
+<IfModule mod_headers.c>
+  <FilesMatch "^index\.php$">
+    Header set X-Robots-Tag "noindex, nofollow"
+  </FilesMatch>
+</IfModule>
