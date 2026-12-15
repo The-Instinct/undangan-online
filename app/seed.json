@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "title": "Alya & Raka - Undangan Pernikahan",
+    "description": "Kami mengundang Anda untuk berbagi kebahagiaan di hari pernikahan kami."
+  },
+  "cover": {
+    "eyebrow": "The Wedding Of",
+    "brideNick": "Alya",
+    "groomNick": "Raka",
+    "dateText": "Sabtu, 20 Maret 2027",
+    "photo": "photo-cover.jpg",
+    "openLabel": "Buka Undangan"
+  },
+  "quote": {
+    "text": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri, supaya kamu dapat ketenangan hati dan menjadikan kasih sayang di antara kamu.",
+    "source": "Q.S. Ar-Rum: 21"
+  },
+  "couple": {
+    "bride": {
+      "nick": "Alya",
+      "full": "Alya Rahmadani, S.Pd.",
+      "parents": "Putri dari Bapak Hendra Wijaya & Ibu Siti Nurhaliza",
+      "photo": "photo-bride.jpg",
+      "instagram": ""
+    },
+    "groom": {
+      "nick": "Raka",
+      "full": "Raka Pratama, S.T.",
+      "parents": "Putra dari Bapak Bambang Pratama & Ibu Ratna Dewi",
+      "photo": "photo-groom.jpg",
+      "instagram": ""
+    }
+  },
+  "countdown": {
+    "target": "2027-03-20T08:00:00+07:00",
+    "label": "Menuju hari bahagia"
+  },
+  "events": [
+    {
+      "name": "Akad Nikah",
+      "dateText": "Sabtu, 20 Maret 2027",
+      "timeText": "08.00 - 10.00 WIB",
+      "place": "Masjid Al-Ikhlas",
+      "address": "Jl. Melati Raya No. 12, Kebayoran Baru, Jakarta Selatan",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Masjid+Al-Ikhlas+Kebayoran+Baru+Jakarta",
+      "calendarStart": "2027-03-20T08:00:00+07:00",
+      "calendarEnd": "2027-03-20T10:00:00+07:00"
+    },
+    {
+      "name": "Resepsi",
+      "dateText": "Sabtu, 20 Maret 2027",
+      "timeText": "11.00 - 14.00 WIB",
+      "place": "Gedung Serbaguna Melati",
+      "address": "Jl. Melati Raya No. 20, Kebayoran Baru, Jakarta Selatan",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gedung+Serbaguna+Melati+Kebayoran+Baru+Jakarta",
+      "calendarStart": "2027-03-20T11:00:00+07:00",
+      "calendarEnd": "2027-03-20T14:00:00+07:00"
+    }
+  ],
+  "story": [
+    {
+      "date": "2019",
+      "title": "Pertama Bertemu",
+      "text": "Dikenalkan oleh teman satu kantor di sebuah acara makan malam. Obrolan singkat yang ternyata tidak berhenti sampai hari itu."
+    },
+    {
+      "date": "2022",
+      "title": "Mulai Berjalan Bersama",
+      "text": "Dari sekadar teman menjadi teman pulang. Kami belajar bahwa hal-hal kecil yang dilakukan bersama terasa jauh lebih berarti."
+    },
+    {
+      "date": "2026",
+      "title": "Lamaran",
+      "text": "Di depan keluarga besar, dengan doa yang sama, kami memutuskan untuk melangkah lebih jauh dan saling menjaga seumur hidup."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "gallery-1.jpg",
+      "caption": "Momen pertama"
+    },
+    {
+      "src": "gallery-2.jpg",
+      "caption": "Sore di pantai"
+    },
+    {
+      "src": "gallery-3.jpg",
+      "caption": "Keluarga"
+    },
+    {
+      "src": "gallery-4.jpg",
+      "caption": "Lamaran"
+    },
+    {
+      "src": "gallery-5.jpg",
+      "caption": "Jalan pagi"
+    },
+    {
+      "src": "gallery-6.jpg",
+      "caption": "Satu langkah lagi"
+    }
+  ],
+  "gift": {
+    "note": "Kehadiran dan doa Anda sudah cukup berarti bagi kami. Namun jika ingin memberi tanda kasih, kami sediakan kanal berikut.",
+    "accounts": [
+      {
+        "bank": "BCA",
+        "number": "1234567890",
+        "holder": "Alya Rahmadani"
+      },
+      {
+        "bank": "Mandiri",
+        "number": "0987654321",
+        "holder": "Raka Pratama"
+      }
+    ],
+    "address": {
+      "label": "Kirim hadiah ke alamat",
+      "text": "Jl. Melati Raya No. 12, Kebayoran Baru, Jakarta Selatan 12110 (a.n. Alya Rahmadani)"
+    }
+  },
+  "rsvp": {
+    "whatsapp": "6281234567890",
+    "note": "Silakan konfirmasi kehadiran lewat WhatsApp agar kami bisa menyiapkan tempat terbaik untuk Anda.",
+    "messageTemplate": "Halo, saya {nama}. Saya ingin mengonfirmasi kehadiran di pernikahan Alya & Raka: {status}."
+  },
+  "closing": {
+    "text": "Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara berkenan hadir dan memberikan doa restu.",
+    "thanks": "Terima kasih",
+    "signature": "Alya & Raka"
+  }
+}

@@ -9,6 +9,18 @@ Semua isi undangan diatur dari satu file, yaitu `content.js`. Tidak perlu paham 
 - Tambahkan nama tamu di belakang link supaya namanya muncul di layar pembuka:
   `https://the-instinct.github.io/undangan-online/?to=Bapak%20Andi`
 
+## Mengubah isi: dua cara
+
+1. **Lewat halaman admin (disarankan).** Di folder `app/` ada aplikasi kecil Node.js + SQLite
+   dengan halaman admin berpassword. Semua isi (nama, tanggal, alamat, rekening, cerita, foto)
+   diubah lewat formulir, dan undangan membaca datanya dari database. Panduan lengkap:
+   [`app/README.md`](app/README.md).
+2. **Lewat `content.js` di GitHub.** Tetap bisa, tanpa install apa pun. Caranya di bawah.
+
+Situs statis di GitHub Pages hanya membaca `content.js`. Kalau mengubah data lewat aplikasi
+admin, tekan **Tulis content.js ke folder situs** di halaman admin, lalu commit dan push supaya
+Pages ikut berubah.
+
 ## Isi folder
 
 | File | Untuk apa |
