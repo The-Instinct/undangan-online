@@ -383,7 +383,7 @@ input[type="file"] {
 
 .meta-table td {
   padding: 5px 0;
-  word-break: break-all;
+  overflow-wrap: anywhere;
 }
 
 code {
