@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Undangan Pernikahan</title>
+  <meta name="description" id="page-description" content="Undangan pernikahan online" />
+  <meta name="theme-color" content="#f6f1e7" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" id="og-title" content="Undangan Pernikahan" />
+  <meta property="og:description" id="og-description" content="Undangan pernikahan online" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-locked">
+
+  <!-- ============ LAYAR PEMBUKA ============ -->
+  <div class="gate" id="gate">
+    <div class="gate__inner">
+      <div class="gate__arch">
+        <p class="gate__eyebrow" id="gate-eyebrow">The Wedding Of</p>
+        <h1 class="gate__names" id="gate-names">Alya &amp; Raka</h1>
+        <span class="rule rule--light" aria-hidden="true"></span>
+        <p class="gate__date" id="gate-date"></p>
+        <button class="btn btn--ghost" id="open-button" type="button">
+          <span id="open-label">Buka Undangan</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ ISI UNDANGAN ============ -->
+  <main id="app"></main>
+
+  <!-- ============ NAVIGASI BAWAH ============ -->
+  <nav class="dock" id="dock" aria-label="Navigasi undangan" hidden></nav>
+
+  <!-- ============ LIGHTBOX GALERI ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galeri foto" hidden>
+    <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Tutup">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" type="button" aria-label="Sebelumnya">&#8249;</button>
+    <figure class="lightbox__figure">
+      <img id="lightbox-img" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" type="button" aria-label="Berikutnya">&#8250;</button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
